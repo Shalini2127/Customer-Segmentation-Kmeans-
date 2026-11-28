@@ -1,0 +1,42 @@
+CUSTOMER SEGMENTATION USING K-MEANS CLUSTERING
+
+1. AIM
+To develop a Python application that groups customers with similar characteristics using the K-Means clustering algorithm.
+
+2. ABSTRACT
+Customer segmentation divides customers into groups based on shared characteristics. This project uses K-Means clustering on age, annual income, monthly visits, and average spending. The resulting groups demonstrate how customer behavior can be explored using data science.
+
+3. SOFTWARE REQUIREMENTS
+Python 3.10 or later, Pandas, NumPy, Matplotlib, Scikit-learn, and a Python IDE.
+
+4. ALGORITHM
+1. Start.
+2. Import the required libraries.
+3. Load the customer dataset from the CSV file.
+4. Select age, annual income, monthly visits, and average spending.
+5. Standardize the selected features.
+6. Plot the elbow curve for different K values.
+7. Apply K-Means with five clusters.
+8. Assign a cluster label to each customer.
+9. Calculate the silhouette score and cluster profiles.
+10. Save the graphs and result files.
+11. Stop.
+
+5. WORKING
+The program reads customer data from customers.csv. StandardScaler puts numerical features on comparable scales. K-Means groups customers according to similarity. The program saves cluster assignments, summary profiles, and visualizations.
+
+6. EXPECTED OUTPUT
+- Elbow method graph.
+- Customer segmentation scatter plot.
+- CSV file containing customer cluster labels.
+- CSV file containing average cluster profiles.
+- Silhouette score displayed in the terminal.
+
+7. APPLICATIONS
+- Understanding customer behavior.
+- Planning targeted marketing.
+- Identifying customer groups with different spending patterns.
+- Supporting customer relationship strategies.
+
+8. CONCLUSION
+This project demonstrates how K-Means clustering can group customers using Python. Graphs and summary tables help explain the resulting groups. The supplied dataset is synthetic and intended for educational use.
